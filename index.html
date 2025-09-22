@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let name = prompt("Enter your name:")
+        alert("Привет, " + name)
+        //2
+        let birthYear = prompt("Enter your year of birth: ")
+        let age = 2025 - birthYear
+        alert("Вам " + age + " лет!")
+
+        //3
+        let lengths = prompt("Enter the length of the side of the square: ")
+        let Perimeter = 4 * lengths
+        alert("Perimeter of a square: " + Perimeter)
+
+        //4
+        let radius = prompt("Enter the radius of the circle: ")
+        let Perimeter = 2 * radius
+        let square = 3.14 * Perimeter
+        alert("Circumference area:" + square)
+
+        //5
+        let distance = prompt("Enter distance in km: ")
+        let hours = prompt("Enter time in hours:")
+        let km = distance / hours
+        alert("Required speed:" + km + "km/h")
+
+        //6
+        const exchangeRate = 0.92
+        let dollars = parseInt(prompt("Enter the amount in dollars: "))
+        let euros = dollars * exchangeRate
+        alert(dollars + " dollars = " + euros + " euros")
+
+        //7
+        let flashdriveGb = parseInt(prompt("Enter the flash drive capacity in GB: "))
+        const filesizeMb = 820
+        let flashDriveMb = flashdriveGb * 1024
+        let numberOfFiles = flashDriveMb / filesizeMb
+        alert("It fits on a flash drive: " + numberOfFiles + " files")
+    </script>
+</body>
+
+</html>
